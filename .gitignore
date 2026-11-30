@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets)
+.env
+server/.env
+client/.env
+
+# Uploaded medical bill documents (NFR3 / Appendix B)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build outputs
+client/dist/
+coverage/
+*.log
+
+# MS Office temporary lock files
+~$*
+
+# Local academic docs (keep local, do not push to GitHub)
+docs/

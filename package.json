@@ -1,0 +1,14 @@
+{
+  "name": "medaudit",
+  "version": "1.0.0",
+  "description": "MedAudit - Medical Bill Verification and Expense Auditing",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "node -e \"const { spawn } = require('child_process'); const s = spawn('npm', ['--prefix', 'server', 'run', 'dev'], { stdio: 'inherit', shell: true }); const c = spawn('npm', ['--prefix', 'client', 'run', 'dev'], { stdio: 'inherit', shell: true }); process.on('SIGINT', () => { s.kill(); c.kill(); process.exit(); });\"",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": {}
+}
